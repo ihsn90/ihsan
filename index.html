@@ -1,9 +1,8 @@
-html
 <!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Öz Isıtma Servis">
@@ -71,7 +70,6 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#14171f;border-top:1px sol
   </div>
   <div class="contact-badge"><strong>İhsan Öz</strong>0505 944 0442</div>
 </header>
-
 <div class="container">
   <div id="t-ariza" class="tab active">
     <div class="card">
@@ -86,7 +84,6 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#14171f;border-top:1px sol
       <div id="f-res"></div>
     </div>
   </div>
-
   <div id="t-param" class="tab">
     <div class="card">
       <div class="card-h"><span>⚙️ Servis Parametreleri</span></div>
@@ -99,7 +96,6 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#14171f;border-top:1px sol
       <div id="p-tbl"></div>
     </div>
   </div>
-
   <div id="t-musteri" class="tab">
     <div class="card">
       <div class="card-h"><span>👤 Müşteri & Servis</span><button class="btn btn-p btn-sm" onclick="openNC()">+ Yeni Müşteri</button></div>
@@ -107,7 +103,6 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#14171f;border-top:1px sol
       <div id="c-list"></div>
     </div>
   </div>
-
   <div id="t-yedek" class="tab">
     <div class="card">
       <div class="card-h"><span>📊 Servis Özeti</span></div>
@@ -124,52 +119,44 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#14171f;border-top:1px sol
     </div>
   </div>
 </div>
-
 <nav>
   <button class="nav-b active" onclick="swTab('ariza',this)"><span style="font-size:19px">⚠️</span><span>Arıza & Çözüm</span></button>
   <button class="nav-b" onclick="swTab('param',this)"><span style="font-size:19px">⚙️</span><span>Parametreler</span></button>
   <button class="nav-b" onclick="swTab('musteri',this)"><span style="font-size:19px">📋</span><span>Müşteriler</span></button>
   <button class="nav-b" onclick="swTab('yedek',this)"><span style="font-size:19px">💾</span><span>Yedek / Özet</span></button>
 </nav>
-
 <div id="mod-f" class="modal"><div class="m-box">
-Kodu dikkatli kullanın.
-➕ Özel Arıza & Çözüm Ekle✕
+  <div class="card-h"><span>➕ Özel Arıza & Çözüm Ekle</span><button onclick="clsM('mod-f')" style="background:none;border:none;color:#fff;font-size:18px">✕</button></div>
+  <div class="banner" id="cf-dev"></div>
+  <div class="g2"><div><label>Arıza Kodu *</label><input id="cf-c" placeholder="E08"></div><div><label>Kategori</label><select id="cf-t"><option>Ateşleme / Gaz</option><option>Sirkülasyon / Isınma</option><option>Sensör / NTC</option><option>Baca / Fan</option><option>Elektronik Kart</option></select></div></div>
+  <div style="margin-bottom:8px"><label>Arıza Tanımı *</label><input id="cf-d" placeholder="Alev algılama hatası"></div>
+  <div style="margin-bottom:8px"><label>Çözüm Adımları (Her satıra 1 adım) *</label><textarea id="cf-s" rows="4"></textarea></div>
+  <div style="margin-bottom:12px"><label>Ölçüm / Parça Notu</label><input id="cf-m" placeholder="İyonizasyon min 1.5 µA"></div>
+  <button class="btn btn-p" onclick="savCF()">Çözümü Kaydet</button>
+</div></div>
 
+<div id="mod-c" class="modal"><div class="m-box">
+  <div class="card-h"><span>Yeni Müşteri & Servis</span><button onclick="clsM('mod-c')" style="background:none;border:none;color:#fff;font-size:18px">✕</button></div>
+  <div class="g2"><div><label>Ad Soyad *</label><input id="mc-n"></div><div><label>Telefon *</label><input type="tel" id="mc-p"></div></div>
+  <div style="margin-bottom:8px"><label>Adres</label><input id="mc-a"></div>
+  <div class="g3"><div><label>Marka</label><select id="mc-b" onchange="updMM()"></select></div><div><label>Model</label><select id="mc-m" onchange="updMK()"></select></div><div><label>kW</label><select id="mc-k"></select></div></div>
+  <div class="g2"><div><label>İşlem</label><select id="mc-ty"><option>Periyodik Kombi Bakımı</option><option>Arıza Onarımı</option><option>Petek Temizliği + Bakım</option><option>Parça Değişimi</option><option>Montaj / İlk Çalıştırma</option></select></div><div><label>Ücret (TL) *</label><input type="number" id="mc-pr"></div></div>
+  <div style="margin-bottom:12px"><label>Yapılan İşlemler / Not</label><textarea id="mc-no" rows="2"></textarea></div>
+  <button class="btn btn-p" onclick="savNC()">Kaydet</button>
+</div></div>
 
-Arıza Kodu *
-KategoriAteşleme / GazSirkülasyon / IsınmaSensör / NTCBaca / FanElektronik Kart
+<div id="mod-j" class="modal"><div class="m-box">
+  <div class="card-h"><span id="mj-tit">Yeni İşlem Ekle</span><button onclick="clsM('mod-j')" style="background:none;border:none;color:#fff;font-size:18px">✕</button></div>
+  <input type="hidden" id="mj-id">
+  <div class="g2"><div><label>Tarih</label><input type="date" id="mj-dt"></div><div><label>İşlem</label><select id="mj-ty"><option>Periyodik Kombi Bakımı</option><option>Arıza Onarımı</option><option>Petek Temizliği + Bakım</option><option>Parça Değişimi</option></select></div></div>
+  <div style="margin-bottom:8px"><label>Ücret (TL) *</label><input type="number" id="mj-pr"></div>
+  <div style="margin-bottom:12px"><label>Yapılan İşlem Detayı</label><textarea id="mj-no" rows="3"></textarea></div>
+  <button class="btn btn-p" onclick="savNJ()">İşlemi Kaydet</button>
+</div></div>
 
-Arıza Tanımı *
-Çözüm Adımları (Her satıra 1 adım) *
-Ölçüm / Parça Notu
-Çözümü Kaydet
-Yeni Müşteri & Servis✕
+<div id="print-area"></div>
 
-Ad Soyad *
-Telefon *
-
-Adres
-
-Marka
-Model
-kW
-
-
-İşlemPeriyodik Kombi BakımıArıza OnarımıPetek Temizliği + BakımParça DeğişimiMontaj / İlk Çalıştırma
-Ücret (TL) *
-
-Yapılan İşlemler / Not
-Kaydet
-Yeni İşlem Ekle✕
-
-
-Tarih
-İşlemPeriyodik Kombi BakımıArıza OnarımıPetek Temizliği + BakımParça Değişimi
-
-Ücret (TL) *
-Yapılan İşlem Detayı
-İşlemi Kaydet
+<script>
 const DB={
 "E.C.A.":{
 "Proteus Premix":{
@@ -237,118 +224,3 @@ pe:"Petek (+) ve (-) tuşlarına aynı anda 6 sn basılı tutun ('F01' veya 'P01
 pa:[{c:"F08",n:"Max Kalorifer Gücü",v:"%0 - %100"},{c:"F13",n:"Sıcaklık Aralığı",v:"00: 85°C | 01: 45°C (Yerden)"}],
 fl:[
 {c:"E01",t:"Ateşleme",d:"Başarısız ateşleme.",s:["Prizde faz-nötr yönünü çevirerek deneyin (Baymak faz-nötr hassastır).","Gaz valfi, ateşleme trafosu ve elektrotları kontrol edin."],m:"Nötr-Toprak < 2V olmalıdır."},
-{c:"E02",t:"Aşırı Isınma",d:"Emniyet termostatı attı.",s:["Tesisat filtresini temizleyin, pompa ve 3 yollu vanayı kontrol edin."],m:"Limit termostat 0 Ohm."}
-]}},
-"Alarko":{
-"Super Fit (SUF)":{
-kws:["24 kW","28 kW","35 kW"],
-sp:{"24 kW":"5.5-24 kW | Pirinç Hidroblok","28 kW":"6.2-28 kW | Pirinç Hidroblok","35 kW":"7.5-35 kW | Pirinç Hidroblok"},
-pe:"Stand-by konumunda 'Mode' ve 'Reset' tuşlarına 5 sn basılı tutun. Şifre '96' veya '12' girin.",
-pa:[{c:"P01",n:"Max Kapasite",v:"%30 - %100"},{c:"P03",n:"Isıtma Modu",v:"0: Radyatör (80°C) | 1: Yerden (45°C)"}],
-fl:[
-{c:"E01",t:"Ateşleme",d:"Alev oluşmadı.",s:["Gaz valfi, giriş basıncı ve elektrotları kontrol edin.","Yoğuşma sifonunu temizleyin."],m:"Giriş basıncı 21 mbar."},
-{c:"E02",t:"Aşırı Isınma",d:"Limit termostat hatası.",s:["Dönüş filtresini temizleyin, pompa ve 3 yollu vanayı kontrol edin."],m:"Limit termostat 0 Ohm."}
-]}},
-"Buderus":{
-"Logamax Plus GB062 / GB122i":{
-kws:["24 kW","30 kW"],
-sp:{"24 kW":"3.0-24 kW | Al-Si Eşanjör","30 kW":"3.4-30 kW | Al-Si Eşanjör"},
-pe:"'Menü' (veya ▲+▼) tuşuna 5 sn basılı tutun. 'L1' görününce 'OK' basın.",
-pa:[{c:"1.3b",n:"Max Isıtma Gücü",v:"%30 - %100"},{c:"2.1A",n:"Max Gidiş Suyu",v:"30°C - 82°C"}],
-fl:[{c:"6A (227)",t:"Ateşleme",d:"Alev algılanmadı.",s:["Gaz vanası, yoğuşma gideri ve iyonizasyon elektrodunu kontrol edin.","Alüminyum-silisyum eşanjör içini temizleyin."],m:"İyonizasyon > 1.5 µA."}]
-}}
-};
-let custs=JSON.parse(localStorage.getItem('oz_c_v2'))||[];
-let cFaults=JSON.parse(localStorage.getItem('oz_f_v2'))||{};
-window.onload=function(){initD('f');initD('p');initMD();renC();updSt()};
-function swTab(t,el){
-document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
-document.querySelectorAll('.nav-b').forEach(x=>x.classList.remove('active'));
-document.getElementById('t-'+t).classList.add('active');
-el.classList.add('active');
-if(t==='yedek')updSt();
-}
-function initD(p){
-const b=document.getElementById(p+'-b');b.innerHTML='';
-Object.keys(DB).forEach(k=>b.innerHTML+=<option value="${k}">${k}</option>);
-updM(p);
-}
-function updM(p){
-const b=document.getElementById(p+'-b').value,m=document.getElementById(p+'-m');m.innerHTML='';
-Object.keys(DB[b]).forEach(k=>m.innerHTML+=<option value="${k}">${k}</option>);
-updK(p);
-}
-function updK(p){
-const b=document.getElementById(p+'-b').value,m=document.getElementById(p+'-m').value,k=document.getElementById(p+'-k');k.innerHTML='';
-DB[b][m].kws.forEach(x=>k.innerHTML+=<option value="${x}">${x}</option>);
-if(p==='f')renF();if(p==='p')renP();
-}
-function renF(){
-const b=document.getElementById('f-b').value,m=document.getElementById('f-m').value,k=document.getElementById('f-k').value;
-const q=document.getElementById('f-q').value.toLowerCase().trim();
-const d=DB[b][m];
-document.getElementById('f-spec').innerHTML=<strong>${b} ${m} (${k}):</strong> ${d.sp[k]||''};
-const list=[...(cFaults[b+'|'+m]||[]),...d.fl].filter(x=>x.c.toLowerCase().includes(q)||x.d.toLowerCase().includes(q)||x.s.some(y=>y.toLowerCase().includes(q)));
-const res=document.getElementById('f-res');res.innerHTML='';
-if(!list.length){res.innerHTML='Sonuç bulunamadı. Sağ üstten yeni çözüm ekleyebilirsiniz.';return;}
-list.forEach(x=>{
-res.innerHTML+=<div class="f-item"><div class="f-top"><div class="f-code">⚠️ ${x.c}</div><span class="f-tag">${x.t||'Arıza'}</span></div><div class="f-desc">${x.d}</div><div class="sol-box"><div class="sol-t">✅ Kontrol & Çözüm Adımları:</div><ol class="sol-steps">${x.s.map(i=>${i}).join('')}</ol>${x.m?🔧 ${x.m}:''}</div></div>;
-});
-}
-function openCF(){
-const b=document.getElementById('f-b').value,m=document.getElementById('f-m').value;
-document.getElementById('cf-dev').innerHTML=Cihaz: <strong>${b} — ${m}</strong>;
-['cf-c','cf-d','cf-s','cf-m'].forEach(i=>document.getElementById(i).value='');
-document.getElementById('mod-f').classList.add('open');
-}
-function savCF(){
-const b=document.getElementById('f-b').value,m=document.getElementById('f-m').value;
-const c=document.getElementById('cf-c').value.trim(),t=document.getElementById('cf-t').value,d=document.getElementById('cf-d').value.trim(),sr=document.getElementById('cf-s').value.trim(),ms=document.getElementById('cf-m').value.trim();
-if(!c||!d||!sr){alert('Kod, tanım ve çözüm adımı girin.');return;}
-const key=b+'|'+m;if(!cFaults[key])cFaults[key]=[];
-cFaults[key].unshift({c,t,d,s:sr.split('\n').filter(x=>x.trim()),m:ms});
-localStorage.setItem('oz_f_v2',JSON.stringify(cFaults));
-clsM('mod-f');renF();
-}
-function renP(){
-const b=document.getElementById('p-b').value,m=document.getElementById('p-m').value,k=document.getElementById('p-k').value;
-const d=DB[b][m];
-document.getElementById('p-guide').innerHTML=<h4>🔑 ${b} ${m} (${k}) — Servis Menüsü Girişi</h4><p>${d.pe}</p><p style="margin-top:6px;color:#fbbf24;font-size:12px"><strong>Teknik Veri:</strong> ${d.sp[k]||''}</p>;
-document.getElementById('p-tbl').innerHTML=<table><thead><tr><th>Kod</th><th>Parametre</th><th>Değer</th></tr></thead><tbody>${d.pa.map(x=>${x.c}${x.n}${x.v}).join('')}</tbody></table>;
-}
-function initMD(){const b=document.getElementById('mc-b');b.innerHTML='';Object.keys(DB).forEach(k=>b.innerHTML+=<option value="${k}">${k}</option>);updMM()}
-function updMM(){const b=document.getElementById('mc-b').value,m=document.getElementById('mc-m');m.innerHTML='';Object.keys(DB[b]).forEach(k=>m.innerHTML+=<option value="${k}">${k}</option>);updMK()}
-function updMK(){const b=document.getElementById('mc-b').value,m=document.getElementById('mc-m').value,k=document.getElementById('mc-k');k.innerHTML='';DB[b][m].kws.forEach(x=>k.innerHTML+=<option value="${x}">${x}</option>)}
-function openNC(){['mc-n','mc-p','mc-a','mc-pr','mc-no'].forEach(i=>document.getElementById(i).value='');document.getElementById('mod-c').classList.add('open')}
-function openNJ(id){const c=custs.find(x=>x.id===id);if(!c)return;document.getElementById('mj-id').value=id;document.getElementById('mj-tit').innerText=c.n+' — Yeni İşlem';document.getElementById('mj-dt').value=new Date().toISOString().split('T')[0];document.getElementById('mj-pr').value='';document.getElementById('mj-no').value='';document.getElementById('mod-j').classList.add('open')}
-function clsM(id){document.getElementById(id).classList.remove('open')}
-function savNC(){
-const n=document.getElementById('mc-n').value.trim(),p=document.getElementById('mc-p').value.trim();
-if(!n||!p){alert('Ad Soyad ve Telefon zorunludur.');return;}
-custs.unshift({id:Date.now().toString(),n,p,a:document.getElementById('mc-a').value.trim(),b:document.getElementById('mc-b').value,m:document.getElementById('mc-m').value,k:document.getElementById('mc-k').value,jobs:[{id:(Date.now()+1).toString(),dt:new Date().toISOString().split('T')[0],ty:document.getElementById('mc-ty').value,pr:parseFloat(document.getElementById('mc-pr').value)||0,no:document.getElementById('mc-no').value.trim()||'Servis işlemi yapıldı.'}]});
-savSt();clsM('mod-c');renC();
-}
-function savNJ(){
-const c=custs.find(x=>x.id===document.getElementById('mj-id').value);if(!c)return;
-c.jobs.unshift({id:Date.now().toString(),dt:document.getElementById('mj-dt').value||new Date().toISOString().split('T')[0],ty:document.getElementById('mj-ty').value,pr:parseFloat(document.getElementById('mj-pr').value)||0,no:document.getElementById('mj-no').value.trim()||'Servis işlemi tamamlandı.'});
-savSt();clsM('mod-j');renC();
-}
-function delC(id){if(confirm('Müşteri silinsin mi?')){custs=custs.filter(x=>x.id!==id);savSt();renC()}}
-function renC(){
-const q=document.getElementById('c-q').value.toLowerCase().trim(),el=document.getElementById('c-list');el.innerHTML='';
-const list=custs.filter(c=>c.n.toLowerCase().includes(q)||c.p.includes(q)||c.b.toLowerCase().includes(q));
-if(!list.length){el.innerHTML='Kayıtlı müşteri yok.';return;}
-list.forEach(c=>{
-const jh=c.jobs.map(j=><div class="h-item"><div><strong>${j.dt} — ${j.ty}</strong><br><span style="color:var(--mut)">${j.no}</span><br><strong style="color:var(--suc)">${j.pr.toLocaleString('tr-TR')} ₺</strong></div><button class="btn btn-i btn-sm" onclick="genPDF('${c.id}','${j.id}')">📄 PDF</button></div>).join('');
-el.innerHTML+=<div class="c-card"><div class="c-top"><div><div style="font-size:16px;font-weight:700">${c.n}</div><div style="font-size:12px;color:var(--pri);font-weight:600">🔥 ${c.b} ${c.m} (${c.k})</div></div><a href="tel:${c.p}" class="btn btn-o btn-sm">📞 Ara</a></div><div style="font-size:12px;color:var(--mut);margin-bottom:8px">📱 ${c.p} ${c.a?'| 📍 '+c.a:''}</div><div style="display:flex;gap:6px"><button class="btn btn-p btn-sm" onclick="openNJ('${c.id}')">+ Sonraki İş Ekle</button><button class="btn btn-d btn-sm" onclick="delC('${c.id}')">Sil</button></div>${jh}</div>;
-});
-}
-function genPDF(cid,jid){
-const c=custs.find(x=>x.id===cid);if(!c)return;const j=c.jobs.find(x=>x.id===jid);if(!j)return;
-document.getElementById('print-area').innerHTML=<div class="pdf-h"><div><div style="font-size:21px;font-weight:800">ÖZ ISITMA SİSTEMLERİ</div><div style="color:#ff7a00;font-weight:700;font-size:13px">Kombi Bakım, Arıza & Servis Formu</div></div><div style="text-align:right;font-size:12.5px"><strong>Yetkili: İhsan Öz</strong><br>Tel: 0505 944 0442<br>Tarih: ${j.dt}</div></div><div class="pdf-b"><h4 style="margin-bottom:6px;border-bottom:1px solid #eee;padding-bottom:4px">MÜŞTERİ & CİHAZ</h4><div class="pdf-r"><span><strong>Müşteri:</strong></span><span>${c.n}</span></div><div class="pdf-r"><span><strong>Telefon:</strong></span><span>${c.p}</span></div><div class="pdf-r"><span><strong>Adres:</strong></span><span>${c.a||'-'}</span></div><div class="pdf-r"><span><strong>Cihaz:</strong></span><span>${c.b} ${c.m} (${c.k})</span></div></div><div class="pdf-b"><h4 style="margin-bottom:6px;border-bottom:1px solid #eee;padding-bottom:4px">İŞLEM DETAYI</h4><div class="pdf-r"><span><strong>İşlem:</strong></span><span>${j.ty}</span></div><div style="margin-top:8px;font-size:13px"><strong>Açıklama:</strong><br><p style="margin-top:4px">${j.no}</p></div><div class="pdf-tot">TOPLAM: ${j.pr.toLocaleString('tr-TR')} TL</div></div><div style="font-size:11px;color:#555">* Bizi tercih ettiğiniz için teşekkür ederiz. — <strong>Öz Isıtma Sistemleri</strong></div><div class="pdf-f"><div><strong>Servis Yetkilisi</strong><br>İhsan Öz<br><br>(İmza / Kaşe)</div><div><strong>Müşteri Onayı</strong><br>${c.n}<br><br>(İmza)</div></div>;
-setTimeout(()=>window.print(),200);
-}
-function savSt(){localStorage.setItem('oz_c_v2',JSON.stringify(custs));updSt()}
-function updSt(){document.getElementById('st-c').innerText=custs.length;let t=0;custs.forEach(c=>c.jobs.forEach(j=>t+=(j.pr||0)));document.getElementById('st-t').innerText=t.toLocaleString('tr-TR')+' ₺'}
-function expB(){const a=document.createElement('a');a.href="data:text/json;charset=utf-8,"+encodeURIComponent(JSON.stringify({custs,cFaults},null,2));a.download=Oz_Isitma_Yedek_${new Date().toISOString().split('T')[0]}.json;document.body.appendChild(a);a.click();a.remove()}
-function impB(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=ev=>{try{const d=JSON.parse(ev.target.result);if(d.custs){custs=d.custs;cFaults=d.cFaults||{};localStorage.setItem('oz_f_v2',JSON.stringify(cFaults));savSt();renC();renF();alert('Yedek yüklendi!')}}catch(err){alert('Hata: '+err.message)}};r.readAsText(f)}
