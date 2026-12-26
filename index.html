@@ -22,7 +22,6 @@ html
             --danger: #ef4444;
             --info: #3b82f6;
         }
-
         * {
             box-sizing: border-box;
             margin: 0;
@@ -30,14 +29,12 @@ html
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             -webkit-tap-highlight-color: transparent;
         }
-
         body {
             background-color: var(--bg-dark);
             color: var(--text-main);
             padding-bottom: 85px;
             line-height: 1.5;
         }
-
         header {
             background: linear-gradient(180deg, #000000 0%, #14171f 100%);
             padding: 14px 16px;
@@ -49,19 +46,16 @@ html
             align-items: center;
             justify-content: space-between;
         }
-
         .brand-box {
             display: flex;
             align-items: center;
             gap: 10px;
         }
-
         .logo-svg {
             width: 38px;
             height: 38px;
             flex-shrink: 0;
         }
-
         .brand-title h1 {
             font-size: 16px;
             font-weight: 800;
@@ -69,7 +63,6 @@ html
             letter-spacing: 0.5px;
             line-height: 1.1;
         }
-
         .brand-title span {
             font-size: 10px;
             color: #ffffff;
@@ -77,39 +70,32 @@ html
             letter-spacing: 1px;
             display: block;
         }
-
         .contact-badge {
             text-align: right;
             font-size: 11px;
             color: var(--text-muted);
         }
-
         .contact-badge strong {
             display: block;
             color: var(--text-main);
             font-size: 12px;
         }
-
         .container {
             max-width: 800px;
             margin: 0 auto;
             padding: 14px;
         }
-
         .tab-content {
             display: none;
             animation: fadeIn 0.2s ease-in-out;
         }
-
         .tab-content.active {
             display: block;
         }
-
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(4px); }
             to { opacity: 1; transform: translateY(0); }
         }
-
         .card {
             background: var(--card-bg);
             border: 1px solid var(--border);
@@ -118,7 +104,6 @@ html
             margin-bottom: 14px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.25);
         }
-
         .card-header {
             font-size: 15px;
             font-weight: 700;
@@ -131,27 +116,21 @@ html
             padding-bottom: 8px;
             gap: 8px;
         }
-
         .grid-3 {
             display: grid;
             grid-template-columns: 1fr 1fr 0.8fr;
             gap: 8px;
             margin-bottom: 12px;
         }
-
         .grid-2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 10px;
             margin-bottom: 12px;
         }
-
         @media (max-width: 480px) {
-            .grid-3 {
-                grid-template-columns: 1fr;
-            }
+            .grid-3 { grid-template-columns: 1fr; }
         }
-
         label {
             display: block;
             font-size: 12px;
@@ -159,7 +138,6 @@ html
             margin-bottom: 4px;
             font-weight: 600;
         }
-
         select, input, textarea {
             width: 100%;
             background: var(--input-bg);
@@ -170,11 +148,7 @@ html
             font-size: 14px;
             outline: none;
         }
-
-        select:focus, input:focus, textarea:focus {
-            border-color: var(--primary);
-        }
-
+        select:focus, input:focus, textarea:focus { border-color: var(--primary); }
         .btn {
             display: inline-flex;
             align-items: center;
@@ -189,7 +163,6 @@ html
             width: 100%;
             transition: all 0.15s;
         }
-
         .btn-primary { background: var(--primary); color: #000; }
         .btn-primary:active { background: var(--primary-hover); transform: scale(0.98); }
         .btn-outline { background: transparent; border: 1px solid var(--primary); color: var(--primary); }
@@ -197,7 +170,6 @@ html
         .btn-info { background: var(--info); color: #fff; }
         .btn-danger { background: var(--danger); color: #fff; }
         .btn-sm { padding: 7px 10px; font-size: 12px; width: auto; }
-
         .spec-banner {
             background: rgba(255, 122, 0, 0.1);
             border: 1px solid rgba(255, 122, 0, 0.3);
@@ -206,10 +178,7 @@ html
             margin-bottom: 12px;
             font-size: 12.5px;
         }
-
         .spec-banner strong { color: var(--primary); }
-
-        /* Gelişmiş Arıza & Adım Adım Çözüm Kartı */
         .fault-item {
             background: var(--input-bg);
             border: 1px solid var(--border);
@@ -218,20 +187,13 @@ html
             padding: 13px;
             margin-bottom: 12px;
         }
-
         .fault-top {
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-bottom: 6px;
         }
-
-        .fault-code {
-            font-size: 16px;
-            font-weight: 800;
-            color: #ff6b6b;
-        }
-
+        .fault-code { font-size: 16px; font-weight: 800; color: #ff6b6b; }
         .fault-tag {
             font-size: 10px;
             background: rgba(239, 68, 68, 0.15);
@@ -240,41 +202,25 @@ html
             border-radius: 6px;
             font-weight: 700;
         }
-
-        .fault-desc {
-            font-size: 13.5px;
-            color: #fff;
-            font-weight: 600;
-            margin-bottom: 8px;
-        }
-
+        .fault-desc { font-size: 13.5px; color: #fff; font-weight: 600; margin-bottom: 8px; }
         .solution-box {
             background: rgba(16, 185, 129, 0.08);
             border: 1px solid rgba(16, 185, 129, 0.25);
             border-radius: 8px;
             padding: 10px;
         }
-
         .solution-title {
             font-size: 12px;
             font-weight: 800;
             color: #34d399;
             margin-bottom: 6px;
-            display: flex;
-            align-items: center;
-            gap: 5px;
         }
-
         .solution-steps {
             padding-left: 18px;
             font-size: 12.5px;
             color: #d1fae5;
         }
-
-        .solution-steps li {
-            margin-bottom: 4px;
-        }
-
+        .solution-steps li { margin-bottom: 4px; }
         .measure-note {
             margin-top: 8px;
             padding-top: 6px;
@@ -282,8 +228,6 @@ html
             font-size: 11.5px;
             color: #93c5fd;
         }
-
-        /* Parametre Tablosu & Giriş Rehberi */
         .param-entry-box {
             background: #1e293b;
             border: 1px solid #334155;
@@ -291,37 +235,11 @@ html
             padding: 12px;
             margin-bottom: 14px;
         }
-
-        .param-entry-box h4 {
-            color: #38bdf8;
-            font-size: 13px;
-            margin-bottom: 6px;
-        }
-
-        .param-entry-box p {
-            font-size: 13px;
-            color: #e2e8f0;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 12.5px;
-        }
-
-        th, td {
-            padding: 9px 7px;
-            text-align: left;
-            border-bottom: 1px solid var(--border);
-        }
-
-        th {
-            color: var(--primary);
-            font-weight: 700;
-            background: rgba(0,0,0,0.2);
-        }
-
-        /* Müşteri Kartları */
+        .param-entry-box h4 { color: #38bdf8; font-size: 13px; margin-bottom: 6px; }
+        .param-entry-box p { font-size: 13px; color: #e2e8f0; }
+        table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+        th, td { padding: 9px 7px; text-align: left; border-bottom: 1px solid var(--border); }
+        th { color: var(--primary); font-weight: 700; background: rgba(0,0,0,0.2); }
         .customer-card {
             background: var(--input-bg);
             border: 1px solid var(--border);
@@ -329,25 +247,12 @@ html
             padding: 14px;
             margin-bottom: 12px;
         }
-
-        .cust-top {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 8px;
-        }
-
+        .cust-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
         .cust-name { font-size: 16px; font-weight: 700; color: #fff; }
         .cust-device { font-size: 12px; color: var(--primary); font-weight: 600; }
         .cust-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 10px; }
         .cust-actions { display: flex; flex-wrap: wrap; gap: 6px; }
-
-        .history-list {
-            margin-top: 10px;
-            padding-top: 10px;
-            border-top: 1px dashed var(--border);
-        }
-
+        .history-list { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border); }
         .history-item {
             background: var(--card-bg);
             padding: 10px;
@@ -359,40 +264,37 @@ html
             align-items: center;
             gap: 8px;
         }
-
-        /* Alt Navigasyon Bar */
         nav.bottom-nav {
             position: fixed;
             bottom: 0;
             left: 0;
             right: 0;
+            background: #14171f;
+            border-top: 1px solid var(--border);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            padding: 8px 4px 18px 4px;
+            z-index: 200;
+        }
+        .nav-item {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .nav-item.active { color: var(--primary); }
+        .nav-icon { font-size: 20px; }
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
 Kodu dikkatli kullanın.
-background: #14171f;
-border-top: 1px solid var(--border);
-display: grid;
-grid-template-columns: repeat(4, 1fr);
-padding: 8px 4px 18px 4px;
-z-index: 200;
-}
-.nav-item {
-background: none;
-border: none;
-color: var(--text-muted);
-display: flex;
-flex-direction: column;
-align-items: center;
-gap: 4px;
-font-size: 11px;
-font-weight: 600;
-cursor: pointer;
-}
-.nav-item.active { color: var(--primary); }
-.nav-icon { font-size: 20px; }
-/* Modal */
-.modal {
-display: none;
-position: fixed;
-inset: 0;
 background: rgba(0,0,0,0.82);
 z-index: 300;
 padding: 16px;
@@ -409,7 +311,6 @@ width: 100%;
 max-width: 500px;
 padding: 18px;
 }
-/* PDF Yazdırma Şablonu */
 #print-area { display: none; }
 @media print {
 body * { visibility: hidden; }
@@ -581,7 +482,6 @@ Parça Değişimi
 Yapılan İşlem & Parça Detayı
 İşlemi Kaydet
 
-// GENİŞLETİLMİŞ KOMBİ VERİ TABANI (Marka -> Model -> kW + Parametreler + Adım Adım Arıza Çözümleri)
 const BOILER_DB = {
 "E.C.A.": {
 "Proteus Premix": {
@@ -608,7 +508,7 @@ tag: "Ateşleme / Gaz",
 desc: "Başarısız ateşleme / Alev algılanmadı.",
 steps: [
 "Daire gaz vanasının açık olduğunu ve ocakta gaz bulunduğunu doğrulayın.",
-"Yoğuşma sifonu (gideri) tıkanmışsa brülör haznesi su dolmuş olabilir; sifonu söküp temizleyin.",
+"Yoğuşma sifonu tıkanmışsa brülör haznesi su dolmuş olabilir; sifonu söküp temizleyin.",
 "Ateşleme ve iyonizasyon elektrodu uçlarındaki kireç/kurumu ince zımpara ile temizleyin, porselen çatlağı varsa değiştirin.",
 "Gaz valfi giriş basıncını (20-21 mbar) ve ateşleme anındaki çıkış basıncını manometre ile ölçün.",
 "Gaz valfi bobin dirençlerini ve anakart ateşleme rölesini kontrol edin."
@@ -621,9 +521,9 @@ tag: "Aşırı Isınma",
 desc: "Limit termostat (95°C) devreyi kesti.",
 steps: [
 "Kombi altındaki kalorifer gidiş ve dönüş vanalarının açık olduğundan emin olun.",
-"Kalorifer dönüş hattındaki pislik tutucu (pislik filtresi) süzgecini söküp temizleyin.",
+"Kalorifer dönüş hattındaki pislik tutucu filtre süzgecini söküp temizleyin.",
 "Sirkülasyon pompasının ön vidasını sökerek rotorun sıkışıp sıkışmadığını kontrol edin.",
-"Üç yollu vana motorunun konum değiştirip değiştirmediğini (ısıtma/sıcak su geçişi) kontrol edin.",
+"Üç yollu vana motorunun konum değiştirip değiştirmediğini kontrol edin.",
 "Ana eşanjör içerisinde kireç/çamur tıkanıklığı varsa kimyasal yıkama uygulayın."
 ],
 measure: "Ölçüm: Limit termostat oda sıcaklığında kapalı devre (0 Ohm) vermelidir."
@@ -645,7 +545,7 @@ tag: "İyonizasyon",
 desc: "Çalışma sırasında alev kaybı veya gaz valfi geri bildirim hatası.",
 steps: [
 "Topraklama hattını ölçün (Nötr-Toprak arası voltaj 2V üzerinde ise kaçak akım alevi keser).",
-"Minimum gaz ayarının (CO2 / O2) çok düşük kalıp kalmadığını baca gazı analizörü veya manometre ile kontrol edin.",
+"Minimum gaz ayarının çok düşük kalıp kalmadığını kontrol edin.",
 "Yoğuşma gideri eğimini kontrol edin; su geri tepiyorsa alevi söndürür."
 ],
 measure: "Ölçüm: Nötr-Toprak arası voltaj < 2 Volt olmalıdır."
@@ -657,7 +557,7 @@ desc: "Tesisat su basıncı düşük (0.8 bar altı).",
 steps: [
 "Doldurma musluğunu açarak basıncı 1.5 bar seviyesine getirin ve musluğu sıkıca kapatın.",
 "Basınç kısa sürede tekrar düşüyorsa genleşme tankı havasını kontrol edin (kombi suyunu boşaltıp 0.8 - 1.0 bar hava basın).",
-"Su basıncı 1.5 bar olduğu halde hata gitmiyorsa su basınç sensörü (transdüser) deliği tıkanmıştır; söküp temizleyin veya değiştirin."
+"Su basıncı 1.5 bar olduğu halde hata gitmiyorsa su basınç sensörü deliği tıkanmıştır; söküp temizleyin veya değiştirin."
 ],
 measure: "Ölçüm: Genleşme tankı ön basıncı boşken 0.8 - 1.0 bar olmalıdır."
 }
@@ -682,7 +582,7 @@ tag: "Ateşleme",
 desc: "Ateşleme başarısız.",
 steps: [
 "Gaz giriş basıncını ve gaz valfi bobin soketlerini kontrol edin.",
-"Ateşleme elektrodu kablosunda atlama (kaçak) olup olmadığını karanlıkta ateşleme yaparak gözlemleyin.",
+"Ateşleme elektrodu kablosunda atlama (kaçak) olup olmadığını gözlemleyin.",
 "Yoğuşma sifonunu temizleyin."
 ],
 measure: "Ölçüm: Giriş gaz basıncı statik 21 mbar olmalıdır."
@@ -692,8 +592,8 @@ code: "E06",
 tag: "Sensör / NTC",
 desc: "Kullanım suyu (DHW) NTC sensör arızası.",
 steps: [
-"Sıcak su çıkış borusu üzerindeki NTC sensör soketinde oksitlenme/gevşeme varsa temizleyin.",
-"Multimetre ile sensör direncini ölçün; açık devre (sonsuz) veya kısa devre (0 Ohm) ise değiştirin."
+"Sıcak su çıkış borusu üzerindeki NTC sensör soketini temizleyin.",
+"Multimetre ile sensör direncini ölçün; açık veya kısa devre ise değiştirin."
 ],
 measure: "Ölçüm: 25°C'de 10 kOhm, 60°C'de ~2.5 kOhm."
 }
@@ -723,7 +623,7 @@ tag: "Ateşleme / Gaz",
 desc: "Başlatma sırasında ateşleme başarısız.",
 steps: [
 "Gaz vanasının açık olduğunu ve gaz valfi girişinde 20-21 mbar gaz bulunduğunu kontrol edin.",
-"Gaz valfi üzerindeki step motorun soketini çıkarıp takın, ateşleme anında valfin açıp açmadığını dinleyin.",
+"Gaz valfi üzerindeki step motorun soketini çıkarıp takın.",
 "Ateşleme elektrodu ve iyonizasyon elektrodunu temizleyin, mesafesini (3-4 mm) kontrol edin.",
 "Yoğuşma sifonu tıkalıysa brülör boğulur; sifonu boşaltıp temizleyin."
 ],
@@ -734,9 +634,9 @@ code: "F29",
 tag: "Alev Kaybı",
 desc: "Çalışma esnasında alev söndü.",
 steps: [
-"Baca ek yerlerini kontrol edin; atık gaz temiz hava emişine karışıyorsa oksijen yetersizliğinden alev söner.",
+"Baca ek yerlerini kontrol edin; atık gaz temiz hava emişine karışıyorsa alev söner.",
 "Topraklama hattını ve faz-nötr bağlantısını kontrol edin.",
-"Gaz regülatörü arızalıysa yüksek yükte gaz basıncı düşüyor olabilir; tam güçte gaz basıncını ölçün."
+"Tam güçte dinamik gaz basıncını ölçün."
 ],
 measure: "Ölçüm: Tam kapasitede dinamik gaz basıncı 17 mbar altına düşmemelidir."
 },
@@ -746,8 +646,8 @@ tag: "Su Basıncı",
 desc: "Tesisat suyu eksik / Kuru yanma koruması.",
 steps: [
 "Tesisat su basıncını 1.5 bar seviyesine tamamlayın.",
-"Basınç yükseldiği halde hata devam ediyorsa su basınç sensörünü söküp içindeki tortuyu temizleyin.",
-"Genleşme tankı patlak veya havasızsa kombi soğuyunca basınç 0.5 bar altına düşer; tanka 0.8 bar hava basın."
+"Basınç yükseldiği halde hata devam ediyorsa su basınç sensörünü söküp tortuyu temizleyin.",
+"Genleşme tankı havasını kontrol edip 0.8 bar hava basın."
 ],
 measure: "Ölçüm: Servis menüsü d.05 parametresinden anlık su basıncını dijital olarak görebilirsiniz."
 },
@@ -756,9 +656,9 @@ code: "F75",
 tag: "Pompa / Sensör",
 desc: "Pompa çalıştığında basınç farkı algılanmadı.",
 steps: [
-"Sirkülasyon pompasının çalıştığından ve hava yapmadığından emin olun (pompa üzerindeki purjörden havasını alın).",
+"Sirkülasyon pompasının çalıştığından ve hava yapmadığından emin olun.",
 "Su basınç sensörünün altındaki ince su kanalı kireçle tıkanmış olabilir; sensörü söküp deliğini temizleyin.",
-"Tesisat dönüş filtresi tamamen tıkalıysa pompa basınç farkı yaratamaz; filtreyi temizleyin."
+"Tesisat dönüş filtresini temizleyin."
 ],
 measure: "Ölçüm: Pompa devreye girdiğinde basınçta en az 0.1 - 0.2 bar artış görülmelidir."
 }
@@ -834,9 +734,9 @@ code: "F.75",
 tag: "Basınç / Pompa",
 desc: "Pompa çalıştığında basınç artışı algılanmadı.",
 steps: [
-"Vaillant kombilerde en sık görülen arızadır: Su basınç sensörünü söküp ucundaki siyah kauçuk diyaframın önündeki tıkanıklığı temizleyin.",
+"Su basınç sensörünü söküp ucundaki siyah kauçuk diyaframın önündeki tıkanıklığı temizleyin.",
 "Sirkülasyon pompasının rotorunu kontrol edin ve sistemin havasını alın.",
-"Genleşme tankı havası tamamen bitmişse basınç dalgalanması algılanmaz; tanka 0.8 bar hava basın."
+"Genleşme tankına 0.8 bar hava basın."
 ],
 measure: "Ölçüm: d.05 ekranından pompa çalışırken 0.1 - 0.2 bar artış görülmelidir."
 },
@@ -846,8 +746,7 @@ tag: "Gaz Valfi / Kart",
 desc: "Gaz valfi kontrol veya kapanma gecikmesi hatası.",
 steps: [
 "Gaz valfi step motoru kablo demetinde kopukluk veya oksitlenme olup olmadığını kontrol edin.",
-"Gaz valfi bobin dirençlerini ölçün; bobin yanmışsa gaz valfini değiştirin.",
-"Valf sağlamsa elektronik anakart üzerindeki sürücü devresi arızalıdır."
+"Gaz valfi bobin dirençlerini ölçün; bobin yanmışsa gaz valfini değiştirin."
 ],
 measure: "Ölçüm: Gaz valfi step motoru sargı dirençleri dengeli olmalıdır."
 }
@@ -899,8 +798,7 @@ desc: "Alev algılanmadı / Ateşleme başarısız.",
 steps: [
 "Gaz vanasını ve giriş gaz basıncını kontrol edin.",
 "İyonizasyon elektrodu kablosunu ve elektrot ucunu temizleyin.",
-"Yoğuşma sifonu tıkalıysa brülör su alır ve ateşleme yapmaz; sifonu temizleyin.",
-"Baca borusunda eğim hatası veya geri tepme olup olmadığını kontrol edin."
+"Yoğuşma sifonu tıkalıysa brülör su alır ve ateşleme yapmaz; sifonu temizleyin."
 ],
 measure: "Ölçüm: İyonizasyon akımı en az 1.5 µA olmalıdır."
 },
@@ -910,8 +808,7 @@ tag: "Aşırı Isınma",
 desc: "Limit termostat (Eşanjör aşırı ısınma) attı.",
 steps: [
 "Dönüş hattı filtresini temizleyin ve tüm petek vanalarının açık olduğunu kontrol edin.",
-"Sirkülasyon pompasının devrini ve sıkışma durumunu kontrol edin.",
-"Üç yollu vana motorunun milini kontrol edin (sıcak su konumunda takılı kalmış olabilir)."
+"Sirkülasyon pompasının devrini ve üç yollu vana motorunu kontrol edin."
 ],
 measure: "Ölçüm: Gidiş-dönüş sıcaklık farkı (Delta T) 20°C'yi geçmemelidir."
 },
@@ -969,7 +866,7 @@ tag: "Su Basıncı",
 desc: "Düşük su basıncı.",
 steps: [
 "Doldurma musluğundan 1.5 bar su basın.",
-"Hata gitmezse basınç anahtarını (sensörünü) kontrol edin."
+"Hata gitmezse basınç anahtarını kontrol edin."
 ],
 measure: "Ölçüm: 1.5 bar su basıncı."
 }
@@ -1056,7 +953,7 @@ tag: "Ateşleme / Gaz",
 desc: "Brülör ateşleme yapmıyor / Alev algılanmadı.",
 steps: [
 "Gaz vanasını, gaz valfi giriş basıncını ve yoğuşma gideri tıkanıklığını kontrol edin.",
-"İyonizasyon elektrodu ucunu temizleyin (Alüminyum-silisyum eşanjörde tortu birikebilir, eşanjör içini fırçalayıp yıkayın).",
+"İyonizasyon elektrodu ucunu temizleyin, alüminyum-silisyum eşanjör içini yıkayın.",
 "Gaz-hava karışım (CO2) ayarını kontrol edin."
 ],
 measure: "Ölçüm: İyonizasyon akımı > 1.5 µA."
@@ -1075,7 +972,6 @@ measure: "Ölçüm: NTC sensörleri 25°C'de ~10-12 kOhm."
 }
 }
 };
-// VERİ DEPOLAMA (Müşteriler + Kullanıcının Kendi Eklediği Arıza Çözümleri)
 let customers = JSON.parse(localStorage.getItem('oz_isitma_customers_v1')) || [];
 let customFaults = JSON.parse(localStorage.getItem('oz_isitma_custom_faults_v1')) || {};
 window.onload = function() {
@@ -1086,8 +982,8 @@ renderCustomers();
 updateStats();
 };
 function switchTab(tabName, el) {
-document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
-document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+document.querySelectorAll('.tab-content').forEach(function(t) { t.classList.remove('active'); });
+document.querySelectorAll('.nav-item').forEach(function(n) { n.classList.remove('active'); });
 document.getElementById('tab-' + tabName).classList.add('active');
 el.classList.add('active');
 if (tabName === 'yedek') updateStats();
@@ -1095,9 +991,8 @@ if (tabName === 'yedek') updateStats();
 function initDropdowns(prefix) {
 const brandSel = document.getElementById(prefix + '-brand');
 brandSel.innerHTML = '';
-Object
-.keys(BOILER_DB).forEach(brand => {
-brandSel.innerHTML += <option value="${brand}">${brand}</option>;
+Object.keys(BOILER_DB).forEach(function(brand) {
+brandSel.innerHTML += '' + brand + '';
 });
 updateModels(prefix);
 }
@@ -1105,8 +1000,8 @@ function updateModels(prefix) {
 const brand = document.getElementById(prefix + '-brand').value;
 const modelSel = document.getElementById(prefix + '-model');
 modelSel.innerHTML = '';
-Object.keys(BOILER_DB[brand]).forEach(model => {
-modelSel.innerHTML += <option value="${model}">${model}</option>;
+Object.keys(BOILER_DB[brand]).forEach(function(model) {
+modelSel.innerHTML += '' + model + '';
 });
 updateKws(prefix);
 }
@@ -1115,13 +1010,12 @@ const brand = document.getElementById(prefix + '-brand').value;
 const model = document.getElementById(prefix + '-model').value;
 const kwSel = document.getElementById(prefix + '-kw');
 kwSel.innerHTML = '';
-BOILER_DB[brand][model].kws.forEach(kw => {
-kwSel.innerHTML += <option value="${kw}">${kw}</option>;
+BOILER_DB[brand][model].kws.forEach(function(kw) {
+kwSel.innerHTML += '' + kw + '';
 });
 if (prefix === 'fault') renderFaults();
 if (prefix === 'param') renderParams();
 }
-// ARIZA KODLARI VE ADIM ADIM ÇÖZÜMLERİ LİSTELE
 function renderFaults() {
 const brand = document.getElementById('fault-brand').value;
 const model = document.getElementById('fault-model').value;
@@ -1129,46 +1023,44 @@ const kw = document.getElementById('fault-kw').value;
 const query = document.getElementById('fault-search').value.toLowerCase().trim();
 const data = BOILER_DB[brand][model];
 const specText = data.kwSpecs[kw] || "";
-document.getElementById('fault-spec-info').innerHTML = <strong>${brand} ${model} (${kw}):</strong> ${specText};
-const deviceKey = ${brand}|${model};
+document.getElementById('fault-spec-info').innerHTML = '' + brand + ' ' + model + ' (' + kw + '): ' + specText;
+const deviceKey = brand + '|' + model;
 const userAdded = customFaults[deviceKey] || [];
-const allFaults = [...userAdded, ...data.faults];
+const allFaults = userAdded.concat(data.faults);
 const container = document.getElementById('fault-results');
 container.innerHTML = '';
-const filtered = allFaults.filter(f =>
-f.code.toLowerCase().includes(query) ||
-f.desc.toLowerCase().includes(query) ||
-(f.tag && f.tag.toLowerCase().includes(query)) ||
-f.steps.some(s => s.toLowerCase().includes(query))
-);
+const filtered = allFaults.filter(function(f) {
+return f.code.toLowerCase().indexOf(query) !== -1 ||
+f.desc.toLowerCase().indexOf(query) !== -1 ||
+(f.tag && f.tag.toLowerCase().indexOf(query) !== -1) ||
+f.steps.some(function(s) { return s.toLowerCase().indexOf(query) !== -1; });
+});
 if (filtered.length === 0) {
-container.innerHTML = <p style="color:var(--text-muted); font-size:13px; text-align:center; padding:15px;">Aradığınız kriterde arıza kodu bulunamadı. Sağ üstteki '+ Çözüm Ekle' butonundan ekleyebilirsiniz.</p>;
+container.innerHTML = 'Aradığınız kriterde arıza kodu bulunamadı. Sağ üstteki + Çözüm Ekle butonundan ekleyebilirsiniz.';
 return;
 }
-filtered.forEach(f => {
-const stepsHtml = f.steps.map(step => <li>\${step}</li>).join('');
-const measureHtml = f.measure ? <div class="measure-note">🔧 \${f.measure}</div> : '';
-container.innerHTML += `
-
-
-⚠️ ${f.code}
-${f.tag || 'Genel Arıza'}
-
-${f.desc}
-
-✅ Sahada Kontrol & Çözüm Adımları:
-${stepsHtml}
-${measureHtml}
-
-
-`;
+filtered.forEach(function(f) {
+const stepsHtml = f.steps.map(function(step) { return '' + step + ''; }).join('');
+const measureHtml = f.measure ? '🔧 ' + f.measure + '' : '';
+container.innerHTML +=
+'' +
+'' +
+'⚠️ ' + f.code + '' +
+'' + (f.tag || 'Genel Arıza') + '' +
+'' +
+'' + f.desc + '' +
+'' +
+'✅ Sahada Kontrol & Çözüm Adımları:' +
+'' + stepsHtml + '' +
+measureHtml +
+'' +
+'';
 });
 }
-// ÖZEL ARIZA ÇÖZÜMÜ EKLEME MODALI
 function openCustomFaultModal() {
 const brand = document.getElementById('fault-brand').value;
 const model = document.getElementById('fault-model').value;
-document.getElementById('cf-target-device').innerHTML = Eklenecek Cihaz: <strong>${brand} — ${model}</strong>;
+document.getElementById('cf-target-device').innerHTML = 'Eklenecek Cihaz: ' + brand + ' — ' + model + '';
 document.getElementById('cf-code').value = '';
 document.getElementById('cf-desc').value = '';
 document.getElementById('cf-steps').value = '';
@@ -1187,58 +1079,68 @@ if (!code || !desc || !stepsRaw) {
 alert("Lütfen arıza kodu, tanımı ve en az bir çözüm adımı girin.");
 return;
 }
-const steps = stepsRaw.split('\n').map(s => s.replace(/^\d+[.-)]\s*/, '').trim()).filter(s => s.length > 0);
-const deviceKey = ${brand}|${model};
+const steps = stepsRaw.split('\n').map(function(s) {
+return s.replace(/^\d+[.-)]\s*/, '').trim();
+}).filter(function(s) { return s.length > 0; });
+const deviceKey = brand + '|' + model;
 if (!customFaults[deviceKey]) customFaults[deviceKey] = [];
 customFaults[deviceKey].unshift({
-code,
-tag,
-desc,
-steps,
+code: code,
+tag: tag,
+desc: desc,
+steps: steps,
 measure: measure ? "Not: " + measure : ""
 });
 localStorage.setItem('oz_isitma_custom_faults_v1', JSON.stringify(customFaults));
 closeModal('modal-fault');
 renderFaults();
 }
-// PARAMETRELERİ LİSTELE
 function renderParams() {
 const brand = document.getElementById('param-brand').value;
 const model = document.getElementById('param-model').value;
 const kw = document.getElementById('param-kw').value;
 const data = BOILER_DB[brand][model];
 const specText = data.kwSpecs[kw] || "";
-document.getElementById('param-entry-guide').innerHTML = `
-🔑 ${brand} model ({kw}) — Servis Parametre Menüsüne Nasıl Girilir?
-${data.paramEntry}
-Teknik Veri (kw): {specText}
-`;
+document.getElementById('param-entry-guide').innerHTML =
+'🔑 ' + brand + ' ' + model + ' (' + kw + ') — Servis Parametre Menüsüne Nasıl Girilir?' +
+'' + data.paramEntry + '' +
+'Teknik Veri (' + kw + '): ' + specText + '';
 let rows = '';
-data.params.forEach(p => {
-rows += `
-${p.code}
-${p.name}${p.val}`;
+data.params.forEach(function(p) {
+rows +=
+'' +
+'' + p.code + '' +
+'' + p.name + '' +
+'' + p.val + '' +
+'';
 });
-document.getElementById('param-table-container').innerHTML = `
-${rows}
-
-Kod	Parametre Açıklaması	Ayar Değerleri
-
-Tablo 1E-Tablolar'a aktar
-`;
+document.getElementById('param-table-container').innerHTML =
+'' +
+'' +
+'' +
+'Kod' +
+'Parametre Açıklaması' +
+'Ayar Değerleri' +
+'' +
+'' +
+'' + rows + '' +
+'';
 }
-// MODAL MARKA-MODEL-KW
 function initModalDropdowns() {
 const bSel = document.getElementById('m-brand');
 bSel.innerHTML = '';
-Object.keys(BOILER_DB).forEach(b => bSel.innerHTML += <option value="${b}">${b}</option>);
+Object.keys(BOILER_DB).forEach(function(b) {
+bSel.innerHTML += '' + b + '';
+});
 updateModalModels();
 }
 function updateModalModels() {
 const b = document.getElementById('m-brand').value;
 const mSel = document.getElementById('m-model');
 mSel.innerHTML = '';
-Object.keys(BOILER_DB[b]).forEach(m => mSel.innerHTML += <option value="${m}">${m}</option>);
+Object.keys(BOILER_DB[b]).forEach(function(m) {
+mSel.innerHTML += '' + m + '';
+});
 updateModalKws();
 }
 function updateModalKws() {
@@ -1246,7 +1148,9 @@ const b = document.getElementById('m-brand').value;
 const m = document.getElementById('m-model').value;
 const kSel = document.getElementById('m-kw');
 kSel.innerHTML = '';
-BOILER_DB[b][m].kws.forEach(k => kSel.innerHTML += <option value="${k}">${k}</option>);
+BOILER_DB[b][m].kws.forEach(function(k) {
+kSel.innerHTML += '' + k + '';
+});
 }
 function openNewCustomerModal() {
 document.getElementById('m-name').value = '';
@@ -1257,10 +1161,10 @@ document.getElementById('m-note').value = '';
 document.getElementById('modal-customer').classList.add('open');
 }
 function openNewJobModal(custId) {
-const cust = customers.find(c => c.id === custId);
+const cust = customers.find(function(c) { return c.id === custId; });
 if (!cust) return;
 document.getElementById('j-cust-id').value = custId;
-document.getElementById('job-modal-title').innerText = ${cust.name} — Yeni İşlem Ekle;
+document.getElementById('job-modal-title').innerText = cust.name + ' — Yeni İşlem Ekle';
 document.getElementById('j-date').value = new Date().toISOString().split('T')[0];
 document.getElementById('j-price').value = '';
 document.getElementById('j-note').value = '';
@@ -1286,12 +1190,17 @@ return;
 const today = new Date().toISOString().split('T')[0];
 customers.unshift({
 id: Date.now().toString(),
-name, phone, address, brand, model, kw,
+name: name,
+phone: phone,
+address: address,
+brand: brand,
+model: model,
+kw: kw,
 jobs: [{
 id: (Date.now() + 1).toString(),
 date: today,
-type,
-price,
+type: type,
+price: price,
 note: note || "Standart servis işlemi uygulandı."
 }]
 });
@@ -1305,13 +1214,13 @@ const date = document.getElementById('j-date').value;
 const type = document.getElementById('j-type').value;
 const price = parseFloat(document.getElementById('j-price').value) || 0;
 const note = document.getElementById('j-note').value.trim();
-const cust = customers.find(c => c.id === custId);
+const cust = customers.find(function(c) { return c.id === custId; });
 if (!cust) return;
 cust.jobs.unshift({
 id: Date.now().toString(),
 date: date || new Date().toISOString().split('T')[0],
-type,
-price,
+type: type,
+price: price,
 note: note || "Servis işlemi tamamlandı."
 });
 saveToStorage();
@@ -1320,7 +1229,7 @@ renderCustomers();
 }
 function deleteCustomer(custId) {
 if (confirm("Bu müşteriyi ve tüm servis geçmişini silmek istediğinize emin misiniz?")) {
-customers = customers.filter(c => c.id !== custId);
+customers = customers.filter(function(c) { return c.id !== custId; });
 saveToStorage();
 renderCustomers();
 }
@@ -1329,68 +1238,104 @@ function renderCustomers() {
 const query = document.getElementById('cust-search').value.toLowerCase().trim();
 const list = document.getElementById('customer-list');
 list.innerHTML = '';
-const filtered = customers.filter(c =>
-c.name.toLowerCase().includes(query) ||
-c.phone.includes(query) ||
-c.brand.toLowerCase().includes(query)
-);
+const filtered = customers.filter(function(c) {
+return c.name.toLowerCase().indexOf(query) !== -1 ||
+c.phone.indexOf(query) !== -1 ||
+c.brand.toLowerCase().indexOf(query) !== -1;
+});
 if (filtered.length === 0) {
-list.innerHTML = <p style="color:var(--text-muted); font-size:13px; text-align:center; padding:20px 0;">Henüz kayıtlı müşteri bulunmuyor. Sağ üstteki '+ Yeni Müşteri' butonundan ekleyebilirsiniz.</p>;
+list.innerHTML = 'Henüz kayıtlı müşteri bulunmuyor. Sağ üstteki + Yeni Müşteri butonundan ekleyebilirsiniz.';
 return;
 }
-filtered.forEach(c => {
+filtered.forEach(function(c) {
 let jobsHtml = '';
-c.jobs.forEach(j => {
-jobsHtml += <div class="history-item"> <div> <strong style="color:#fff;">${j.date} — ${j.type}</strong><br> <span style="color:var(--text-muted);">${j.note}</span><br> <strong style="color:var(--success);">${j.price.toLocaleString('tr-TR')} ₺</strong> </div> <button class="btn btn-info btn-sm" onclick="generatePDF('${c.id}', '${j.id}')">📄 PDF Fiş</button> </div>;
+c.jobs.forEach(function(j) {
+jobsHtml +=
+'' +
+'' +
+'' + j.date + ' — ' + j.type + '
+' +
+'' + j.note + '
+' +
+'' + j.price.toLocaleString('tr-TR') + ' ₺' +
+'' +
+'📄 PDF Fiş' +
+'';
 });
-list.innerHTML += <div class="customer-card"> <div class="cust-top"> <div> <div class="cust-name">${c.name}</div> <div class="cust-device">🔥 ${c.brand} ${c.model} (${c.kw})</div> </div> <a href="tel:${c.phone}" class="btn btn-outline btn-sm">📞 Ara</a> </div> <div class="cust-meta"> 📱 ${c.phone} ${c.address ? ' | 📍 ' + c.address : ''} </div> <div class="cust-actions"> <button class="btn btn-primary btn-sm" onclick="openNewJobModal('${c.id}')">+ Sonraki İş / Bakım Ekle</button> <button class="btn btn-danger btn-sm" onclick="deleteCustomer('${c.id}')">Sil</button> </div> <div class="history-list"> <div style="font-size:11px; color:var(--text-muted); margin-bottom:6px; font-weight:700;">SERVİS GEÇMİŞİ (${c.jobs.length} Kayıt)</div> ${jobsHtml} </div> </div>;
+list.innerHTML +=
+'' +
+'' +
+'' +
+'' + c.name + '' +
+'🔥 ' + c.brand + ' ' + c.model + ' (' + c.kw + ')' +
+'' +
+'📞 Ara' +
+'' +
+'📱 ' + c.phone + (c.address ? ' | 📍 ' + c.address : '') + '' +
+'' +
+'+ Sonraki İş / Bakım Ekle' +
+'Sil' +
+'' +
+'' +
+'SERVİS GEÇMİŞİ (' + c.jobs.length + ' Kayıt)' +
+jobsHtml +
+'' +
+'';
 });
 }
 function generatePDF(custId, jobId) {
-const cust = customers.find(c => c.id === custId);
+const cust = customers.find(function(c) { return c.id === custId; });
 if (!cust) return;
-const job = cust.jobs.find(j => j.id === jobId);
+const job = cust.jobs.find(function(j) { return j.id === jobId; });
 if (!job) return;
 const printArea = document.getElementById('print-area');
-printArea.innerHTML = `
-
-
-ÖZ ISITMA SİSTEMLERİ
-Kombi Bakım, Arıza & Teknik Servis Formu
-
-
-Yetkili: İhsan Öz
-
-Tel: 0505 944 0442
-
-Tarih: ${job.date}
-
-MÜŞTERİ & CİHAZ BİLGİLERİ
-Müşteri Adı Soyadı:${cust.name}
-Telefon:${cust.phone}
-Adres:${cust.address || '-'}
-Cihaz Marka / Model:${cust.brand} cust.model ({cust.kw})
-YAPILAN İŞLEM DETAYLARI
-İşlem Türü:${job.type}
-
-Açıklama / Değişen Parçalar:
-${job.note}
-TOPLAM TUTAR: ${job.price.toLocaleString('tr-TR')} TL
-
-* Cihazınızın verimli ve güvenli çalışması için yılda en az 1 kez periyodik kombi bakımı yaptırmanız önerilir.
-
-* Bizi tercih ettiğiniz için teşekkür ederiz. — Öz Isıtma Sistemleri
-Servis Yetkilisi
+printArea.innerHTML =
+'' +
+'' +
+'ÖZ ISITMA SİSTEMLERİ' +
+'Kombi Bakım, Arıza & Teknik Servis Formu' +
+'' +
+'' +
+'Yetkili: İhsan Öz
+' +
+'Tel: 0505 944 0442
+' +
+'Tarih: ' + job.date +
+'' +
+'' +
+'' +
+'MÜŞTERİ & CİHAZ BİLGİLERİ' +
+'Müşteri Adı Soyadı:' + cust.name + '' +
+'Telefon:' + cust.phone + '' +
+'Adres:' + (cust.address || '-') + '' +
+'Cihaz Marka / Model:' + cust.brand + ' ' + cust.model + ' (' + cust.kw + ')' +
+'' +
+'' +
+'YAPILAN İŞLEM DETAYLARI' +
+'İşlem Türü:' + job.type + '' +
+'' +
+'Açıklama / Değişen Parçalar:
+' +
+'' + job.note + '' +
+'' +
+'TOPLAM TUTAR: ' + job.price.toLocaleString('tr-TR') + ' TL' +
+'' +
+'' +
+'* Cihazınızın verimli ve güvenli çalışması için yılda en az 1 kez periyodik kombi bakımı yaptırmanız önerilir.
+' +
+'* Bizi tercih ettiğiniz için teşekkür ederiz. — Öz Isıtma Sistemleri' +
+'' +
+'' +
+'Servis Yetkilisi
 İhsan Öz
 
-(İmza / Kaşe)
-Müşteri Onayı
-${cust.name}
+(İmza / Kaşe)' +
+'Müşteri Onayı
+' + cust.name + '
 
-(İmza)
-
-`;
-setTimeout(() => { window.print(); }, 200);
+(İmza)' +
+'';
+setTimeout(function() { window.print(); }, 200);
 }
 function saveToStorage() {
 localStorage.setItem('oz_isitma_customers_v1', JSON.stringify(customers));
@@ -1399,7 +1344,9 @@ updateStats();
 function updateStats() {
 document.getElementById('stat-cust').innerText = customers.length;
 let total = 0;
-customers.forEach(c => c.jobs.forEach(j => total += (j.price || 0)));
+customers.forEach(function(c) {
+c.jobs.forEach(function(j) { total += (j.price || 0); });
+});
 document.getElementById('stat-total').innerText = total.toLocaleString('tr-TR') + ' ₺';
 }
 function exportBackup() {
@@ -1411,7 +1358,7 @@ const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.string
 const dlAnchor = document.createElement('a');
 const dateStr = new Date().toISOString().split('T')[0];
 dlAnchor.setAttribute("href", dataStr);
-dlAnchor.setAttribute("download", Oz_Isitma_Tam_Yedek_${dateStr}.json);
+dlAnchor.setAttribute("download", "Oz_Isitma_Tam_Yedek_" + dateStr + ".json");
 document.body.appendChild(dlAnchor);
 dlAnchor.click();
 dlAnchor.remove();
@@ -1442,13 +1389,4 @@ alert("Dosya okunamadı: " + err.message);
 };
 reader.readAsText(file);
 }
-
-
-
-### Yeni Eklenen Özellikler:
-1.  **Adım Adım Sahada Çözüm & Ölçüm Değerleri:** Her arıza kodunun altında artık madde madde kontrol sırası *(gaz basıncı, iyonizasyon akımı µA değeri, NTC kOhm dirençleri, genleşme tankı bar ayarı, yoğuşma sifonu vb.)* yer alır.
-2.  **Kendi Arıza Çözümünüzü Ekleme (`+ Çözüm Ekle`):** Sağ üstteki **"+ Çözüm Ekle"** butonuna basarak sahada karşılaştığınız yeni bir arıza kodunu ve kendi çözüm notlarınızı seçili marka/modele ekleyebilirsiniz. Aldığınız yedek dosyası bu özel çözümleri de kapsar.
-
-<FollowUp>
-Bu kodu GitHub'da oluşturduğunuz yeni depoya **`index.html`** olarak yükleyip yayına aldınız mı, yoksa **yükleme aşamasında** yardımcı olmamı ister misiniz?
 </FollowUp>
